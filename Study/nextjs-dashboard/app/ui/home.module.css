@@ -1,0 +1,16 @@
+.shape {
+    height: 0;
+    width: 0;
+    border-bottom: 30px solid black;
+    border-left: 20px solid transparent;
+    border-right: 20px solid transparent;
+}
+
+.header_page {
+    position: relative;
+    width: 0;
+    height: 0;
+    border-left: 15px transparent;
+    border-right: 26px transparent;
+    border-bottom: black;
+}
